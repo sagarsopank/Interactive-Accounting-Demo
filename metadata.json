@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix TallyPrime Interactive Instant Demo",
+  "description": "Interactive guided software training application simulating TallyPrime workflows with clickable hotspots, keyboard shortcuts, form auto-fill, and a hotspot coordinate picker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

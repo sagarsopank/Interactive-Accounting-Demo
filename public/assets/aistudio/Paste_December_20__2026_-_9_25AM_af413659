@@ -1,0 +1,293 @@
+1. Session 05 — Tally Prime Accounting Groups: Practical Assignments (5.3)
+
+Source: sessionFiveAssignmentData.ts
+Task: Create each company in Tally Prime and create all listed Accounting Sub-Groups under their specified Primary Group.
+
+Assignment 1: JMD Textiles India Pvt Ltd (Textiles & Apparel Company)
+Particulars	Information
+Name	JMD Textiles India Pvt Ltd
+Address	A202, Kamal Business Park, Malviya Road, Pune, Maharashtra 410100
+Contact	020 4520 25200 || 09810250XXX
+E-Mail	info@jmdtextiles.com
+FY	2023-24
+Other details	As default
+
+Sub-Groups to Create (23):
+
+#	Sub-Group	Under Primary Group
+1	Labour Cost Expenses	Direct Expenses
+2	Royalty & Other Charges	Direct Expenses
+3	Travelling & Conveyance	Indirect Expenses
+4	Employee Cost Expenses	Indirect Expenses
+5	Employee Benefit Expenses	Indirect Expenses
+6	Communication Expenses	Indirect Expenses
+7	IT Expenses	Indirect Expenses
+8	Legal and Professional Expense	Indirect Expenses
+9	Office Expenses	Indirect Expenses
+10	Rates & Taxes	Indirect Expenses
+11	Recruitment & Training Expenses	Indirect Expenses
+12	Rent Expenses	Indirect Expenses
+13	Sales & Marketing	Indirect Expenses
+14	Utility Expenses	Indirect Expenses
+15	Other Income	Indirect Incomes
+16	Employee Payable	Current Liabilities
+17	Employee Statutory Payments	Current Liabilities
+18	Provision for Tax	Current Liabilities
+19	Tangible Fixed Assets	Fixed Assets
+20	In-Tangible Fixed Assets	Fixed Assets
+21	FD with Banks	Investments
+22	TDS Receivable	Current Assets
+23	With Holding Tax	Current Assets
+Assignment 2: Sahyadri Electronics & Appliances Pvt Ltd (Electronics Trading & Retail)
+Particulars	Information
+Name	Sahyadri Electronics & Appliances Pvt Ltd
+Address	Plot 14, Shivaji Nagar Commercial Complex, Pune, Maharashtra 411005
+Contact	020 2553 4100 || 09822045XXX
+E-Mail	accounts@sahyadrielectronics.in
+FY	2024-25
+Other details	As default
+
+Sub-Groups to Create (16):
+
+#	Sub-Group	Under Primary Group
+1	Pune & Mumbai Retail Showrooms	Branch / Divisions
+2	Directors Capital Contribution	Capital Account
+3	Domestic Appliance Purchases	Purchase Accounts
+4	Imported Electronics Purchases	Purchase Accounts
+5	Retail Counter Sales	Sales Accounts
+6	Corporate & B2B Bulk Sales	Sales Accounts
+7	Extended Warranty Service Income	Direct Incomes
+8	Dealer Target Rebate Income	Indirect Incomes
+9	Inward Freight & Octroi Charges	Direct Expenses
+10	Home Delivery & Installation Charges	Direct Expenses
+11	After-Sales Repair & Servicing	Indirect Expenses
+12	Payment Gateway & POS Charges	Indirect Expenses
+13	Maharashtra Credit Customers	Sundry Debtors
+14	National Brand Distributors	Sundry Creditors
+15	Working Capital Cash Credit	Bank OD A/c
+16	Finished Electronics Inventory	Stock-in-Hand
+Assignment 3: Shree Ganesh Agro Foods LLP (Food Processing & Manufacturing)
+Particulars	Information
+Name	Shree Ganesh Agro Foods LLP
+Address	Sector C-18, Satpur MIDC Industrial Area, Nashik, Maharashtra 422007
+Contact	0253 235 8900 || 09423078XXX
+E-Mail	info@ganeshagrofoods.com
+FY	2024-25
+Other details	As default
+
+Sub-Groups to Create (16):
+
+#	Sub-Group	Under Primary Group
+1	General & Capital Reserves	Reserves & Surplus
+2	Term Loan for Plant Expansion	Secured Loans
+3	Partners Unsecured Borrowings	Unsecured Loans
+4	Scheduled Commercial Banks	Bank Accounts
+5	Plant & Branch Petty Cash	Cash-in-Hand
+6	MIDC Land & Lease Deposits	Deposits (Asset)
+7	Farmer Crop & Mandi Advances	Loans & Advances (Asset)
+8	GST Output & Input Ledgers	Duties & Taxes
+9	Gratuity & Bonus Provisions	Provisions
+10	Pre-Operative Incorporation Costs	Misc. Expenses (ASSET)
+11	Unreconciled Bank Clearing	Suspense A/c
+12	Factory Power & Boiler Fuel	Direct Expenses
+13	Food-Grade Packaging & Labelling	Direct Expenses
+14	FSSAI Quality Lab & Testing	Indirect Expenses
+15	Cold Chain Fleet Insurance	Indirect Expenses
+16	By-Product & Agro Scrap Realisation	Indirect Incomes
+2. Session 06 — Ledger Creation in Tally Prime: Practical Assignments (6.2)
+
+Source: sessionSixAssignmentData.ts
+Task: Open each Session 05 company in Tally Prime and create all 3 ledgers under each existing Accounting Sub-Group (165 total ledgers).
+
+Assignment 1: JMD Textiles India Pvt Ltd (FY 2023-24 — 23 Sub-Groups × 3 = 69 Ledgers)
+#	Sub-Group (Primary Group)	3 Ledgers to Create
+1	Labour Cost Expenses (Direct Expenses)	Weaving Floor Wages A/c · Stitching & Tailoring Labour A/c · Factory Loading & Unloading Wages A/c
+2	Royalty & Other Charges (Direct Expenses)	Fabric Design Royalty A/c · Brand Licensing Royalty A/c · Dyeing & Processing Job Charges A/c
+3	Travelling & Conveyance (Indirect Expenses)	Local Conveyance Expenses A/c · Domestic Business Travel A/c · Staff Hotel & Lodging Expenses A/c
+4	Employee Cost Expenses (Indirect Expenses)	Office Staff Salary A/c · Sales Executive Commission A/c · Overtime & Shift Allowance A/c
+5	Employee Benefit Expenses (Indirect Expenses)	Employer PF Contribution A/c · Staff Medical Insurance A/c · Employee Canteen & Welfare A/c
+6	Communication Expenses (Indirect Expenses)	Office Telephone & Landline A/c · Broadband & Internet Charges A/c · Courier & Postage Expenses A/c
+7	IT Expenses (Indirect Expenses)	Tally & ERP Software Renewal A/c · Server & Cloud Hosting Charges A/c · Computer AMC & Repairs A/c
+8	Legal and Professional Expense (Indirect Expenses)	Statutory Audit Fees A/c · GST & Tax Consultancy Fees A/c · Legal Advisory Retainer A/c
+9	Office Expenses (Indirect Expenses)	Printing & Stationery A/c · Office Housekeeping & Cleaning A/c · Tea, Coffee & Refreshments A/c
+10	Rates & Taxes (Indirect Expenses)	Municipal Property Tax A/c · Shop Act Licence Renewal Fees A/c · Professional Tax Employer Expense A/c
+11	Recruitment & Training Expenses (Indirect Expenses)	Job Portal Subscription Charges A/c · HR Placement Agency Fees A/c · Staff Technical Training Workshop A/c
+12	Rent Expenses (Indirect Expenses)	Head Office Rent A/c · Textile Godown Rent A/c · Showroom Lease Rent A/c
+13	Sales & Marketing (Indirect Expenses)	Digital Ads & Social Media A/c · Textile Exhibition & Stall Fees A/c · Brochure & Sample Catalogue Printing A/c
+14	Utility Expenses (Indirect Expenses)	Office Electricity Charges A/c · Water Supply & Tanker Charges A/c · DG Set Diesel & Power Backup A/c
+15	Other Income (Indirect Incomes)	Bank Fixed Deposit Interest A/c · Discount Received from Suppliers A/c · Textile Fabric Scrap Sale A/c
+16	Employee Payable (Current Liabilities)	Salary Payable A/c · Staff Bonus Payable A/c · Employee Reimbursement Payable A/c
+17	Employee Statutory Payments (Current Liabilities)	PF Payable A/c · ESIC Payable A/c · Professional Tax Payable A/c
+18	Provision for Tax (Current Liabilities)	Income Tax Provision FY 23-24 A/c · Deferred Tax Liability Provision A/c · Advance Tax Adjustment Provision A/c
+19	Tangible Fixed Assets (Fixed Assets)	Office Furniture & Fixtures A/c · Industrial Sewing Machines A/c · Office Computers & Printers A/c
+20	In-Tangible Fixed Assets (Fixed Assets)	JMD Brand Trademark A/c · Enterprise Accounting Software Licence A/c · Company E-Commerce Portal Rights A/c
+21	FD with Banks (Investments)	SBI 3-Year Fixed Deposit A/c · HDFC Corporate Term Deposit A/c · ICICI Tax-Saver FD A/c
+22	TDS Receivable (Current Assets)	TDS Receivable u/s 194C A/c · TDS Receivable u/s 194J A/c · TDS Receivable on Bank Interest A/c
+23	With Holding Tax (Current Assets)	TCS Receivable on Fabric Purchase A/c · Export Withholding Tax Credit A/c · Foreign Remittance Tax Credit A/c
+Assignment 2: Sahyadri Electronics & Appliances Pvt Ltd (FY 2024-25 — 16 Sub-Groups × 3 = 48 Ledgers)
+#	Sub-Group (Primary Group)	3 Ledgers to Create
+1	Pune & Mumbai Retail Showrooms (Branch / Divisions)	Shivaji Nagar Flagship Branch A/c · Kothrud Retail Outlet Branch A/c · Andheri Mumbai Showroom Branch A/c
+2	Directors Capital Contribution (Capital Account)	Rajesh Kulkarni Equity Capital A/c · Snehal Deshmukh Equity Capital A/c · Director Share Application Capital A/c
+3	Domestic Appliance Purchases (Purchase Accounts)	Local GST Appliances Purchase @ 18% A/c · Interstate IGST Appliances Purchase @ 28% A/c · Home Kitchen Appliances Purchase A/c
+4	Imported Electronics Purchases (Purchase Accounts)	Imported Smart TVs Purchase A/c · Imported Audio Systems Purchase A/c · Custom Duty & Clearing Purchase A/c
+5	Retail Counter Sales (Sales Accounts)	Counter GST Sales @ 18% A/c · Counter GST Sales @ 28% A/c · EMI & Finance Counter Sales A/c
+6	Corporate & B2B Bulk Sales (Sales Accounts)	Corporate Office Bulk Sales A/c · Interstate B2B IGST Sales A/c · Hospitality & Hotel Bulk Sales A/c
+7	Extended Warranty Service Income (Direct Incomes)	2-Year Extended Warranty Plan Income A/c · AC Annual Maintenance Contract Income A/c · Paid Installation Service Charges A/c
+8	Dealer Target Rebate Income (Indirect Incomes)	Quarterly Brand Volume Rebate A/c · Festive Display Scheme Incentive A/c · Cash Payment Prompt Rebate A/c
+9	Inward Freight & Octroi Charges (Direct Expenses)	Warehouse Inward Transport Freight A/c · Port to Showroom Container Cartage A/c · Transit Goods Insurance Premium A/c
+10	Home Delivery & Installation Charges (Direct Expenses)	Customer Home Delivery Van Charges A/c · Split AC Wall-Mount Installation Cost A/c · LED TV Technician Fitting Charges A/c
+11	After-Sales Repair & Servicing (Indirect Expenses)	Spare Parts Replacement Expense A/c · Service Centre Technician Charges A/c · Warranty Claim Handling Expense A/c
+12	Payment Gateway & POS Charges (Indirect Expenses)	Credit Card POS MDR Charges A/c · UPI & Razorpay Gateway Fees A/c · Bajaj Finserv Subvention Charges A/c
+13	Maharashtra Credit Customers (Sundry Debtors)	Deccan Grand Hotel Pune A/c · Symbiosis Campus Facilities A/c · Chinchwad Tech Park Infra Pvt Ltd A/c
+14	National Brand Distributors (Sundry Creditors)	LG Electronics India Distributors A/c · Samsung West India Supply Hub A/c · Voltas Cooling Solutions Distributors A/c
+15	Working Capital Cash Credit (Bank OD A/c)	Bank of Maharashtra CC Limit A/c · Axis Bank Working Capital OD A/c · Kotak Inventory Funding OD A/c
+16	Finished Electronics Inventory (Stock-in-Hand)	Air Conditioners Opening Stock A/c · Smart LED Televisions Stock A/c · Refrigerators & Washers Stock A/c
+Assignment 3: Shree Ganesh Agro Foods LLP (FY 2024-25 — 16 Sub-Groups × 3 = 48 Ledgers)
+#	Sub-Group (Primary Group)	3 Ledgers to Create
+1	General & Capital Reserves (Reserves & Surplus)	LLP General Reserve Fund A/c · Plant Modernisation Reserve A/c · Retained Earnings Surplus A/c
+2	Term Loan for Plant Expansion (Secured Loans)	SIDBI Cold Storage Term Loan A/c · SBI Food Processing Machinery Loan A/c · HDFC Commercial Vehicle Hypothecation Loan A/c
+3	Partners Unsecured Borrowings (Unsecured Loans)	Unsecured Loan from Partner Prakash Patil A/c · Unsecured Loan from Partner Meera Joshi A/c · Inter-Corporate Short-Term Borrowing A/c
+4	Scheduled Commercial Banks (Bank Accounts)	State Bank of India Current A/c · HDFC Bank Nashik MIDC Current A/c · ICICI Bank Export Collection A/c
+5	Plant & Branch Petty Cash (Cash-in-Hand)	Satpur Factory Imprest Petty Cash A/c · Mandi Procurement Cash Counter A/c · Nashik Dispatch Office Cash A/c
+6	MIDC Land & Lease Deposits (Deposits (Asset))	MIDC Satpur Plot Lease Deposit A/c · MSEDCL High-Tension Electricity Deposit A/c · Cold Storage Ammonia Tank Security Deposit A/c
+7	Farmer Crop & Mandi Advances (Loans & Advances (Asset))	Lasalgaon Onion Farmers Advance A/c · Pimpalgaon Grape Growers Advance A/c · APMC Mandi Commission Agent Advance A/c
+8	GST Output & Input Ledgers (Duties & Taxes)	CGST Ledger A/c · SGST Ledger A/c · IGST Ledger A/c
+9	Gratuity & Bonus Provisions (Provisions)	Factory Staff Gratuity Provision A/c · Diwali Statutory Bonus Provision A/c · Leave Encashment Provision A/c
+10	Pre-Operative Incorporation Costs (Misc. Expenses (ASSET))	LLP Registration & Stamp Duty Expense A/c · Factory Project Feasibility Report Cost A/c · Initial FSSAI Plant Setup Expense A/c
+11	Unreconciled Bank Clearing (Suspense A/c)	NEFT Unidentified Receipt Suspense A/c · Mandi Settlement Difference Suspense A/c · Cheque Clearing Pending Suspense A/c
+12	Factory Power & Boiler Fuel (Direct Expenses)	MSEDCL Factory Industrial Power Bill A/c · Steam Boiler Briquette & Biomass Fuel A/c · Cold Room Chiller Electricity A/c
+13	Food-Grade Packaging & Labelling (Direct Expenses)	Vacuum Food-Grade Pouches Purchase A/c · Corrugated Export Master Cartons A/c · Barcode & FSSAI Printed Labels A/c
+14	FSSAI Quality Lab & Testing (Indirect Expenses)	Pesticide Residue Lab Testing Fees A/c · Microbiological Food Safety Audit A/c · ISO 22000 Certification Renewal A/c
+15	Cold Chain Fleet Insurance (Indirect Expenses)	Reefer Van Comprehensive Insurance A/c · Cold Storage Stock Fire Insurance A/c · Marine Cargo Export Transit Insurance A/c
+16	By-Product & Agro Scrap Realisation (Indirect Incomes)	De-Oiled Agro Husk Sale Income A/c · Rejected Packaging Cardboard Scrap A/c · Empty Food-Grade Drums Sale Income A/c
+3. Session 07 — Tally Prime Voucher Types: 7 Practical Example Cases (7.3)
+
+Source: sessionSevenExamplesData.ts (92 transactions total)
+
+Example 1: Basic Trading & Banking Operations (Sangam Electronic — 12 Transactions)
+
+Focus: Capital introduction, cash deposit & withdrawal (Contra), cash/credit purchase & sales, and party settlements.
+
+#	Transaction	Voucher (Key)	Debit (Dr)	Credit (Cr)
+1	Sangam Electronic (Capital) Started Business With Cash Rs 5,00,000	Receipt (F6)	Cash (Cash-in-Hand) ₹5,00,000	Sangam Electronic (Capital) (Capital Account) ₹5,00,000
+2	Cash Deposit In Bank Of Baroda 20,000	Contra (F4)	Bank of Baroda (Bank Accounts) ₹20,000	Cash (Cash-in-Hand) ₹20,000
+3	Cash Withdrawal From Bank Of Baroda 15,000	Contra (F4)	Cash (Cash-in-Hand) ₹15,000	Bank of Baroda (Bank Accounts) ₹15,000
+4	Purchased Goods From Sumit Pvt Ltd On Credit 1,15,000	Purchase (F9)	Purchase A/c (Purchase Accounts) ₹1,15,000	Sumit Pvt Ltd (Sundry Creditors) ₹1,15,000
+5	Purchased Goods In Cash 2,00,000	Purchase (F9)	Purchase A/c (Purchase Accounts) ₹2,00,000	Cash (Cash-in-Hand) ₹2,00,000
+6	Sale Goods To Deep Bajwal On Credit 85,000	Sales (F8)	Deep Bajwal (Sundry Debtors) ₹85,000	Sales A/c (Sales Accounts) ₹85,000
+7	Sale Goods On Cash 50,000	Sales (F8)	Cash (Cash-in-Hand) ₹50,000	Sales A/c (Sales Accounts) ₹50,000
+8	Cash Received From Deep Bajwal 80,000	Receipt (F6)	Cash (Cash-in-Hand) ₹80,000	Deep Bajwal (Sundry Debtors) ₹80,000
+9	Cash Paid To Sumit Pvt Ltd 65,000	Payment (F5)	Sumit Pvt Ltd (Sundry Creditors) ₹65,000	Cash (Cash-in-Hand) ₹65,000
+10	Purchased Goods In Cash 20,000	Purchase (F9)	Purchase A/c (Purchase Accounts) ₹20,000	Cash (Cash-in-Hand) ₹20,000
+11	Sale Goods On Cash 16,000	Sales (F8)	Cash (Cash-in-Hand) ₹16,000	Sales A/c (Sales Accounts) ₹16,000
+12	Cash Withdrawal From Bank Of Baroda 5,000	Contra (F4)	Cash (Cash-in-Hand) ₹5,000	Bank of Baroda (Bank Accounts) ₹5,000
+Example 2: Compound Entries, Assets, & Drawings (Amit Pvt Ltd — 12 Transactions)
+
+Focus: Compound capital with multiple assets, bank loans, credit fixed assets in Journal (F7), cash vs. goods drawings, and loan repayment.
+
+#	Transaction	Voucher (Key)	Debit (Dr)	Credit (Cr)
+A	Amit Pvt Ltd Started Business with multiple assets	Receipt (F6) (or Journal)	Cash ₹2,00,000; Furniture ₹1,00,000; Building ₹5,00,000; Machinery ₹85,000	Amit Pvt Ltd (Capital) (Capital Account) ₹8,85,000
+B	Loan Taken (Cash) From Yes Bank 3,00,000	Receipt (F6)	Cash (Cash-in-Hand) ₹3,00,000	Yes Bank Loan (Loans (Liability)) ₹3,00,000
+C	Loan Taken (Cash) From SBI Bank 1,50,000	Receipt (F6)	Cash (Cash-in-Hand) ₹1,50,000	SBI Bank Loan (Loans (Liability)) ₹1,50,000
+D	Sofa Set Purchased From Pooja Furniture On Credit 60,000	Journal (F7)	Sofa Set (Furniture) (Fixed Assets) ₹60,000	Pooja Furniture (Sundry Creditors) ₹60,000
+E	Chair And Table Purchased From Sara Furniture On Credit 20,000	Journal (F7)	Chair & Table (Fixed Assets) ₹20,000	Sara Furniture (Sundry Creditors) ₹20,000
+F	Purchased Goods In Cash 1,50,000	Purchase (F9)	Purchase A/c (Purchase Accounts) ₹1,50,000	Cash (Cash-in-Hand) ₹1,50,000
+G	Sale Goods On Cash 75,000	Sales (F8)	Cash (Cash-in-Hand) ₹75,000	Sales A/c (Sales Accounts) ₹75,000
+H	Cash Deposit In Bank Of India 15,000	Contra (F4)	Bank of India (Bank Accounts) ₹15,000	Cash (Cash-in-Hand) ₹15,000
+I	Cash Draw From Business For Personal Use (Drawing) 5,000	Payment (F5)	Drawings A/c (Capital Account) ₹5,000	Cash (Cash-in-Hand) ₹5,000
+J	Goods Taken For Personal Use (Drawing) 6,000	Journal (F7)	Drawings A/c (Capital Account) ₹6,000	Purchase A/c (Purchase Accounts) ₹6,000
+K	Purchase Mahindra Tempo On Credit From Sonalika Vehicle 3,00,000	Journal (F7)	Mahindra Tempo (Fixed Assets) ₹3,00,000	Sonalika Vehicle (Sundry Creditors) ₹3,00,000
+L	Cash Paid To SBI Bank 1,00,000	Payment (F5)	SBI Bank Loan (Loans (Liability)) ₹1,00,000	Cash (Cash-in-Hand) ₹1,00,000
+Example 3: Trade Discounts & Cash Discounts (Sumit — 14 Transactions)
+
+Focus: Compound Receipt (Discount Allowed — Indirect Expenses) and Compound Payment (Discount Received — Indirect Incomes) during full bill settlements.
+
+#	Transaction	Voucher (Key)	Debit (Dr)	Credit (Cr)
+A	Sumit (Capital) Started Business With Cash Rs 4,00,000	Receipt (F6)	Cash ₹4,00,000	Sumit (Capital) ₹4,00,000
+B	Cash Deposit In Bank Of India 60,000	Contra (F4)	Bank of India ₹60,000	Cash ₹60,000
+C	Purchased Goods From Sahil Pvt Ltd On Credit 1,50,000	Purchase (F9)	Purchase A/c ₹1,50,000	Sahil Pvt Ltd (Sundry Creditors) ₹1,50,000
+D	Sale Goods To Shital Pvt Ltd On Credit 1,00,000	Sales (F8)	Shital Pvt Ltd (Sundry Debtors) ₹1,00,000	Sales A/c ₹1,00,000
+E	Received Cash from Shital Pvt Ltd Rs 95,000 and Discount Given 5,000	Receipt (F6)	Cash ₹95,000; Discount Allowed (Indirect Expenses) ₹5,000	Shital Pvt Ltd ₹1,00,000
+F	Paid Cash to Sahil Pvt Ltd Rs 1,45,000 and Discount Received 5,000	Payment (F5)	Sahil Pvt Ltd ₹1,50,000	Cash ₹1,45,000; Discount Received (Indirect Incomes) ₹5,000
+G	Purchased Goods From Suman Electronics On Credit 50,000	Purchase (F9)	Purchase A/c ₹50,000	Suman Electronics (Sundry Creditors) ₹50,000
+H	Sale Goods To Kapil Electronics On Credit 2,00,000	Sales (F8)	Kapil Electronics (Sundry Debtors) ₹2,00,000	Sales A/c ₹2,00,000
+I	Received Cash from Kapil Electronics Rs 1,90,000 and Discount Given 10,000	Receipt (F6)	Cash ₹1,90,000; Discount Allowed (Indirect Expenses) ₹10,000	Kapil Electronics ₹2,00,000
+J	Paid Cash to Suman Electronics Rs 48,000 and Discount Received 2,000	Payment (F5)	Suman Electronics ₹50,000	Cash ₹48,000; Discount Received (Indirect Incomes) ₹2,000
+K	Purchased Goods From Rajiv On Credit 30,000	Purchase (F9)	Purchase A/c ₹30,000	Rajiv (Sundry Creditors) ₹30,000
+L	Sale Goods To Sandeep On Credit 40,000	Sales (F8)	Sandeep (Sundry Debtors) ₹40,000	Sales A/c ₹40,000
+M	Received Cash from Sandeep Rs 39,000 and Discount Given 1,000	Receipt (F6)	Cash ₹39,000; Discount Allowed (Indirect Expenses) ₹1,000	Sandeep ₹40,000
+N	Paid Cash to Rajiv Rs 27,000 and Discount Received 3,000	Payment (F5)	Rajiv ₹30,000	Cash ₹27,000; Discount Received (Indirect Incomes) ₹3,000
+Example 4: Comprehensive Operating Expenses (Soham Pvt Ltd — 14 Transactions)
+
+Focus: Indirect Expenses vs. Direct Expenses (Wages A/c) paid via Cash and Bank of India cheques using Payment (F5).
+
+#	Transaction	Voucher (Key)	Debit (Dr)	Credit (Cr)
+A	Soham Pvt Ltd Started Business with Multiple Assets	Receipt (F6) (or Journal)	Cash ₹6,00,000; Furniture ₹2,00,000; Building ₹9,00,000; Machinery ₹95,000; Bank of India ₹6,30,000	Soham Pvt Ltd (Capital) ₹24,25,000
+B	Purchased Goods In Cash 3,50,000	Purchase (F9)	Purchase A/c ₹3,50,000	Cash ₹3,50,000
+C	Sale Goods On Cash 4,50,000	Sales (F8)	Cash ₹4,50,000	Sales A/c ₹4,50,000
+D	Electricity Bill Paid by Cheque (Bank of India) 15,000	Payment (F5)	Electricity Expenses (Indirect Expenses) ₹15,000	Bank of India ₹15,000
+E	Water Bill Paid by Cheque (Bank of India) 9,000	Payment (F5)	Water Bill Expenses (Indirect Expenses) ₹9,000	Bank of India ₹9,000
+F	Stationery Expense Paid in Cash 2,500	Payment (F5)	Stationery Expenses (Indirect Expenses) ₹2,500	Cash ₹2,500
+G	Building Rent Paid in Cash 20,000	Payment (F5)	Rent Paid (Indirect Expenses) ₹20,000	Cash ₹20,000
+H	Salary Paid to Staff in Cash 60,000	Payment (F5)	Salary A/c (Indirect Expenses) ₹60,000	Cash ₹60,000
+I	Advertisement Expenses Paid by Cheque (Bank of India) 13,000	Payment (F5)	Advertisement Exp (Indirect Expenses) ₹13,000	Bank of India ₹13,000
+J	Machinery Repairing Exp Paid by Cheque (Bank of India) 23,000	Payment (F5)	Repairs & Maintenance (Indirect Expenses) ₹23,000	Bank of India ₹23,000
+K	Newspaper Exp Paid in Cash 690	Payment (F5)	Newspaper Expenses (Indirect Expenses) ₹690	Cash ₹690
+L	Tea Expenses Paid in Cash 850	Payment (F5)	Staff Welfare / Tea Exp (Indirect Expenses) ₹850	Cash ₹850
+M	Internet Bill Paid by Cheque (Bank of India) 3,000	Payment (F5)	Internet Expenses (Indirect Expenses) ₹3,000	Bank of India ₹3,000
+N	Wages Paid to Shantabai in Cash 1,600	Payment (F5)	Wages A/c (Direct Expenses) ₹1,600	Cash ₹1,600
+Example 5: Indirect Incomes & Banking (Divya Pvt Ltd — 10 Transactions)
+
+Focus: Cash & Cheque Receipts for Commission, Interest, Rent, Fees, Brokerage, Discount, Old Asset disposal, and Yes Bank Contra entries.
+
+#	Transaction	Voucher (Key)	Debit (Dr)	Credit (Cr)
+A	Divya Pvt Ltd Started Business with Multiple Assets	Receipt (F6)	Cash ₹6,00,000; Furniture ₹2,00,000; Building ₹9,00,000; Machinery ₹95,000; Bank of India ₹6,30,000	Divya Pvt Ltd (Capital) ₹24,25,000
+B	Received Commission From Sumit in Cash 9,600	Receipt (F6)	Cash ₹9,600	Commission Received (Indirect Incomes) ₹9,600
+C	Received Interest From Ashutosh in Cash 600	Receipt (F6)	Cash ₹600	Interest Received (Indirect Incomes) ₹600
+D	Received Rent From Bipin in Cash 6,600	Receipt (F6)	Cash ₹6,600	Rent Received (Indirect Incomes) ₹6,600
+E	Sale Old Furniture (Income) in Cash 9,500	Receipt (F6)	Cash ₹9,500	Furniture (Fixed Assets) ₹9,500
+F	Received Fees From Student by Cheque (Bank of India) 26,000	Receipt (F6)	Bank of India ₹26,000	Fees Received (Indirect Incomes) ₹26,000
+G	Received Brokerage From Amar by Cheque (Bank of India) 4,000	Receipt (F6)	Bank of India ₹4,000	Brokerage Received (Indirect Incomes) ₹4,000
+H	Received Discount in Cash 1,000	Receipt (F6)	Cash ₹1,000	Discount Received (Indirect Incomes) ₹1,000
+I	Cash Deposit In Yes Bank 30,000	Contra (F4)	Yes Bank (Bank Accounts) ₹30,000	Cash ₹30,000
+J	Cash Withdrawal From Yes Bank 25,000	Contra (F4)	Cash ₹25,000	Yes Bank (Bank Accounts) ₹25,000
+Example 6: Returns — Debit Note & Credit Note (Disha Pvt Ltd — 13 Transactions)
+
+Focus: Paired credit Purchase → Purchase Return (Debit Note Alt+F5) and credit Sales → Sales Return (Credit Note Alt+F6) workflows.
+
+#	Transaction	Voucher (Key)	Debit (Dr)	Credit (Cr)
+A	Disha Pvt Ltd Started Business with Cash 8,00,000 & Furniture 3,00,000	Receipt (F6)	Cash ₹8,00,000; Furniture ₹3,00,000	Disha Pvt Ltd (Capital) ₹11,00,000
+B	Purchased Goods From Dhanashree Textiles On Credit 3,60,000	Purchase (F9)	Purchase A/c ₹3,60,000	Dhanashree Textiles (Sundry Creditors) ₹3,60,000
+C	Purchase Return to Dhanashree Textiles 60,000	Debit Note (Alt+F5)	Dhanashree Textiles ₹60,000	Purchase Return (Purchase Accounts) ₹60,000
+D	Sold Goods To Mr Raj Sharma On Credit 2,00,000	Sales (F8)	Mr Raj Sharma (Sundry Debtors) ₹2,00,000	Sales A/c ₹2,00,000
+E	Sale Return from Mr Raj Sharma 50,000	Credit Note (Alt+F6)	Sales Return (Sales Accounts) ₹50,000	Mr Raj Sharma ₹50,000
+F	Purchased Goods From Neha Varma Textiles On Credit 4,50,000	Purchase (F9)	Purchase A/c ₹4,50,000	Neha Varma Textiles (Sundry Creditors) ₹4,50,000
+G	Purchase Return to Neha Varma Textiles 90,000	Debit Note (Alt+F5)	Neha Varma Textiles ₹90,000	Purchase Return (Purchase Accounts) ₹90,000
+H	Sold Goods To Disha and Sons On Credit 6,00,000	Sales (F8)	Disha and Sons (Sundry Debtors) ₹6,00,000	Sales A/c ₹6,00,000
+I	Sale Return from Disha and Sons 80,000	Credit Note (Alt+F6)	Sales Return (Sales Accounts) ₹80,000	Disha and Sons ₹80,000
+J	Purchased Goods From Samir Mart On Credit 8,50,000	Purchase (F9)	Purchase A/c ₹8,50,000	Samir Mart (Sundry Creditors) ₹8,50,000
+K	Purchase Return to Samir Mart 70,000	Debit Note (Alt+F5)	Samir Mart ₹70,000	Purchase Return (Purchase Accounts) ₹70,000
+L	Sold Goods To Rina Beauty Center On Credit 9,30,000	Sales (F8)	Rina Beauty Center (Sundry Debtors) ₹9,30,000	Sales A/c ₹9,30,000
+M	Sale Return from Rina Beauty Center 65,000	Credit Note (Alt+F6)	Sales Return (Sales Accounts) ₹65,000	Rina Beauty Center ₹65,000
+Example 7: Dated Transactions & Bill Allocations (Arjun — 17 Transactions)
+
+Focus: Full October 2010 business cycle using F2 (Change Date), Bill-by-Bill References (New Ref / Agst Ref), Returns, Banking, Loans & Drawings.
+
+#	Date	Bill Ref	Transaction	Voucher (Key)	Debit (Dr)	Credit (Cr)
+A	01 Oct 2010	—	Arjun (Capital) Started Business with Cash 10,00,000	Receipt (F6)	Cash ₹10,00,000	Arjun (Capital) ₹10,00,000
+B	02 Oct 2010	—	Received Cash as Bank Loan from HDFC Bank 5,00,000	Receipt (F6)	Cash ₹5,00,000	HDFC Bank Loan (Loans (Liability)) ₹5,00,000
+C	02 Oct 2010	—	Opened a Bank Account with Cash in Bank SBT 2,00,000	Contra (F4)	SBT Bank (Bank Accounts) ₹2,00,000	Cash ₹2,00,000
+D	03 Oct 2010	—	Bought Furniture from Furniture Mart 1,00,000	Journal (F7)	Furniture (Fixed Assets) ₹1,00,000	Furniture Mart (Sundry Creditors) ₹1,00,000
+E	04 Oct 2010	—	Paid Printing Charge in Cash 500	Payment (F5)	Printing Charges (Indirect Expenses) ₹500	Cash ₹500
+F	04 Oct 2010	—	Bought Machinery in Cash 1,20,000	Payment (F5) (or Journal)	Machinery (Fixed Assets) ₹1,20,000	Cash ₹1,20,000
+G	05 Oct 2010	Bill No: 108	Purchased Goods from Aroma Traders 85,000	Purchase (F9)	Purchase A/c ₹85,000	Aroma Traders (Sundry Creditors) ₹85,000
+H	06 Oct 2010	—	Telephone Charge Paid by SBT Cheque 1,800	Payment (F5)	Telephone Charges (Indirect Expenses) ₹1,800	SBT Bank ₹1,800
+I	08 Oct 2010	Agst Bill No: 108	Purchase Return to Aroma Traders 5,000	Debit Note (Alt+F5)	Aroma Traders ₹5,000	Purchase Return (Purchase Accounts) ₹5,000
+J	10 Oct 2010	Agst Bill No: 108	Cash Paid to Aroma Traders 25,000	Payment (F5)	Aroma Traders ₹25,000	Cash ₹25,000
+K	11 Oct 2010	Bill No: 2	Sold Goods to Kishore 40,000	Sales (F8)	Kishore (Sundry Debtors) ₹40,000	Sales A/c ₹40,000
+L	12 Oct 2010	Agst Bill No: 2	Cash Received from Kishore 25,000	Receipt (F6)	Cash ₹25,000	Kishore ₹25,000
+M	13 Oct 2010	Agst Bill No: 2	Sale Returned from Kishore 5,000	Credit Note (Alt+F6)	Sales Return (Sales Accounts) ₹5,000	Kishore ₹5,000
+N	15 Oct 2010	—	Cash Withdrawn from SBT Bank 10,000	Contra (F4)	Cash ₹10,000	SBT Bank ₹10,000
+O	16 Oct 2010	—	Paid Cash as Loan Repayment to HDFC 1,00,000	Payment (F5)	HDFC Bank Loan ₹1,00,000	Cash ₹1,00,000
+P	17 Oct 2010	—	Cheque of Bank SBT Issued to Furniture Mart 50,000	Payment (F5)	Furniture Mart ₹50,000	SBT Bank ₹50,000
+Q	25 Oct 2010	—	Cash Withdrawn from SBT Bank for Personal Use (Drawing) 5,000	Payment (F5)	Drawings A/c (Capital Account) ₹5,000	Cash ₹5,000 (note: source data credits Cash)
